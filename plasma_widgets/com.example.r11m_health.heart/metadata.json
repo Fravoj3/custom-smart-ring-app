@@ -1,0 +1,17 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "R11M Health"
+      }
+    ],
+    "Category": "Utilities",
+    "Description": "Nothing-style R11M Heart Rate, BP, SpO2 & Stress Index",
+    "Icon": "applications-health",
+    "Id": "com.example.r11m_health.heart",
+    "Name": "R11M Heart & Stress",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

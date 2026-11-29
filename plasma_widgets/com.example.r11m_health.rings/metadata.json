@@ -1,0 +1,17 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "R11M Health"
+      }
+    ],
+    "Category": "Utilities",
+    "Description": "Nothing-style R11M Recovery Rings (Move, Steps, Sleep)",
+    "Icon": "applications-health",
+    "Id": "com.example.r11m_health.rings",
+    "Name": "R11M Recovery Rings",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

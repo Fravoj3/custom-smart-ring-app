@@ -1,0 +1,17 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "R11M Health"
+      }
+    ],
+    "Category": "Utilities",
+    "Description": "Nothing-style R11M Sleep Duration, Score, Deep/REM & Efficiency",
+    "Icon": "applications-health",
+    "Id": "com.example.r11m_health.sleep",
+    "Name": "R11M Sleep",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}
