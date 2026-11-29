@@ -1,6 +1,6 @@
 # Custom vibecoded R11M smart ring monitor app
 
-I created this app inspired by NOTHING UI for my cheap chinease ring R11M whose app required google account and recently added google ads. For this and also privacy concerns I wanted to create my own app without the knowlage how to communicate with bluetooth devices and how to comunicate specifically with this ring. That was made possible due to the AI advancemets, we decompiled the original app and gathered how the app comunicates. I also wanted it to have custom widgets on my computer and my phone. Because it can be connected to only one device at a time, there is a functionality to sync multiple devices when they are bot on the same network.
+I created this app inspired by Nothing OS UI for my cheap Chinese R11M ring, whose official app required a Google account and recently added Google Ads. Because of this, as well as privacy concerns, I wanted to build my own app—even without prior knowledge of how to communicate with Bluetooth devices or this specific ring. Thanks to advances in AI, we were able to decompile the original app and figure out how it communicates. I also wanted custom widgets on both my computer and my phone. Because the ring can only be connected to one device at a time, the app includes a way to sync multiple devices whenever they are both on the same network.
 
 Built with **Flutter** for **Linux (Fedora)** and **Android**.
 
